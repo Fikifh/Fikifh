@@ -4,6 +4,10 @@
 
 🔭 Currently shipping: **AI TikTok Affiliate Intelligence Platform** — a closed-loop AI pipeline for TikTok affiliators (product research → multi-persona script → visual plan → policy safety → analytics feedback).
 
+🎓 **S1 Teknik Informatika — UIN Sunan Gunung Djati Bandung** (2015–2019)
+
+💼 **Senior Backend Developer @ PT. Cerebrum Edukanesia Nusantara** (Cerebrum.id) — platform edukasi blended learning skala nasional. Joined September 2019, seminggu sebelum wisuda. 7+ tahun sampai sekarang (2026).
+
 🌍 Based in Indonesia · 🇮🇩 · Building in Bahasa Indonesia by default, English-capable.
 
 ---
