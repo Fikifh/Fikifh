@@ -1,12 +1,14 @@
 # Hi, I'm Fiki Firmansyah 👋
 
-**Solo backend developer building AI-driven SaaS platforms for the Indonesian and SEA creator economy.**
+**Senior Backend Developer at PT. Cerebrum Edukanesia Nusantara (Cerebrum.id).**
 
-🔭 Currently shipping: **AI TikTok Affiliate Intelligence Platform** — a closed-loop AI pipeline for TikTok affiliators (product research → multi-persona script → visual plan → policy safety → analytics feedback).
+🏢 **Backend API for 17 platform edukasi** — CEREBRUM.id, JADIASN.id, JADIBUMN.id, JADIOJK.id, JADIPOLISI.id, JADIPPG.id, JADIPPPK.id, JADIPRAJURIT.id, JADISEKDIN.id, JADISELLER.id, JAGOJEPANG.id, JAGOKULIAH.id, JAGOTPA.id, JADIPCPM.id, JADIBEASISWA.id, PSIKOTESKERJA.id, TOEFLACADEMY.id.
 
 🎓 **S1 Teknik Informatika — UIN Sunan Gunung Djati Bandung** (2015–2019)
 
-💼 **Senior Backend Developer @ PT. Cerebrum Edukanesia Nusantara** (Cerebrum.id) — platform edukasi blended learning skala nasional. Joined September 2019, seminggu sebelum wisuda. 7+ tahun sampai sekarang (2026).
+💼 **Senior Backend Developer @ PT. Cerebrum Edukanesia Nusantara** sejak **Oktober 2019** (seminggu sebelum wisuda). 7+ tahun sampai sekarang (2026). Backend untuk API frontend, integrasi payment, sistem CBT, video learning, dan analytics.
+
+🔧 Side project: **[AI TikTok Affiliate Intelligence Platform](https://github.com/Fikifh/AiTiktokAffiliateIntelligencePlatform)** — multi-agent LLM pipeline untuk TikTok content creator.
 
 🌍 Based in Indonesia · 🇮🇩 · Building in Bahasa Indonesia by default, English-capable.
 
@@ -14,81 +16,46 @@
 
 ## 🛠️ Tech Stack
 
-**Backend**
-- Node.js · TypeScript · NestJS (modular monolith)
-- PostgreSQL 16 + Row-Level Security (multi-tenant)
-- Prisma · BullMQ + Redis (job queue)
-- REST + OpenAPI 3.1 + RFC 7807
+**Backend (production)**
+- Go · TypeScript · Node.js · NestJS · PHP/Laravel · Python
+- Clean Architecture · Modular Monolith · Microservices
+- PostgreSQL + Row-Level Security · Prisma · BullMQ + Redis
 
-**Frontend**
-- Next.js 14 (App Router) · React · TanStack Query · Zustand
-- Internationalization (i18n: Indonesian, English)
-
-**AI / ML**
+**AI / LLM**
 - Multi-agent LLM pipelines (Gemini primary, OpenAI fallback)
 - Structured JSON Schema enforcement with repair-max-2
-- Vision OCR for analytics screenshot ingestion
-- Persona-driven content generation (Silvy Savage, Friendly Educator, etc.)
+- Vision OCR · sentiment analysis · persona-driven content
 
-**Tooling**
-- Docker Compose · Vitest · GitHub Actions
-- Cloudflare R2 (object storage) · Caddy (reverse proxy)
+**Frontend / Mobile**
+- Next.js 14 (App Router) · React · TanStack Query · Zustand
+- Android (Java/Kotlin) · Jetpack · Ionic
+
+**DevOps**
+- Docker Compose · Caddy · GitHub Actions · Cloudflare R2
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### [AI TikTok Affiliate Intelligence Platform](https://github.com/Fikifh/AiTiktokAffiliateIntelligencePlatform)
+Closed-loop AI pipeline for TikTok affiliators: product research → multi-persona script (Silvy Savage) → visual plan → 13-category policy safety → analytics feedback. Stack: NestJS + Next.js 14 + Prisma + PostgreSQL (RLS) + BullMQ + Gemini. 36+ design docs.
 
-> Closed-loop AI intelligence pipeline for TikTok affiliators.
+### [Content Factory Generator](https://github.com/Fikifh/content-factory-generator)
+Python · Auto-generate TikTok script & video (Gemini 2.5 Flash → JSON script → Edge TTS → Pexels → MoviePy).
 
-A SaaS that turns chaotic TikTok affiliate workflows into a **predictable, data-driven pipeline**. Acts as a synthetic expert team: Creative Director, Consumer Psychology Strategist, TikTok SEO Specialist, Performance Marketer, Scriptwriter, Visual Director, and AI Coach.
+### [Clean Architecture · Go](https://github.com/Fikifh/clean-architectur-golang)
+Go · Reference implementation pattern backend scalable & maintainable.
 
-**Highlights**
-- 🎯 19-attribute Creative Blueprint Engine
-- ✍️ Multi-persona Script Engine (Silvy Savage, Friendly Educator, ...)
-- 🛡️ 13-category Policy & Claim Safety Scanner (anti-shadowban)
-- 📊 4-level AI Coach Daily Brief (Observation · Inference · Hypothesis · Recommendation)
-- 🔁 Winning pattern extraction to Account Memory (learning loop)
-- 🏢 Multi-tenant RLS at the database level
-
-**Stack:** NestJS · Next.js 14 · Prisma · PostgreSQL · BullMQ · Gemini · Cloudflare R2
-
-📐 **36+ design documents** covering architecture, AI orchestration, business rules, security, and roadmap.
-
----
-
-## 📜 Other Work
-
-| Repo | What | Year |
-|---|---|---|
-| [`content-factory-generator`](https://github.com/Fikifh/content-factory-generator) | Python · Auto-generate TikTok script & video using AI | 2026 |
-| [`clean-architectur-golang`](https://github.com/Fikifh/clean-architectur-golang) | Go · Clean Architecture reference | 2023 |
-| [`react-admin-template`](https://github.com/Fikifh/react-admin-template) | React · Admin dashboard template | 2022 |
-| [`Microservices`](https://github.com/Fikifh/Microservices) ⭐1 | Microservices practice | 2022 |
-| [`fikifh.github.io`](https://fikifh.github.io) | Portfolio site | 2020 |
-
----
-
-## 💡 What I'm Working On
-
-- 🧠 Building **closed-loop AI pipelines** that learn from real user data
-- 🇮🇩 Making AI tools **Bahasa Indonesia-native** for the SEA creator market
-- 🛡️ Solving **policy safety** for AI-generated content (anti-shadowban)
-- 📚 Writing **exhaustive design docs** before writing code (see `docs/` in featured project)
-
-## 🤝 Open To
-
-- 🤖 **AI workflow collaborations** — multi-agent, structured output, LLM ops
-- 🏗️ **Modular monolith architecture** — happy to talk tradeoffs vs microservices
-- 🇮🇩 **Indonesian tech community** — talks, mentoring, open-source contributions
+### [Microservices](https://github.com/Fikifh/Microservices) ⭐ 1
+Demo isolated system architecture.
 
 ---
 
 ## 📫 Reach Out
 
 - 🌐 Portfolio: [fikifh.github.io](https://fikifh.github.io)
-- 💼 GitHub: [@Fikifh](https://github.com/Fikifh)
+- 💼 LinkedIn: [linkedin.com/in/fikifirmansyah](https://www.linkedin.com/in/fikifirmansyah)
+- 💻 GitHub: [@Fikifh](https://github.com/Fikifh)
 - 📧 Email: fikiirmansyah@gmail.com
 
 ---
